@@ -118,3 +118,13 @@ Discourse is built with [love, Internet style.](https://www.youtube.com/watch?v=
 =======
 # forum_chomeur
 forum de chômeurs
+
+en mode développement sur WSL2
+# lancer le serveur Redis
+redis-server
+
+# lancer le serveur Rails
+bin/rails server
+
+# lancer le serveur Ember
+bin/ember-cli 
