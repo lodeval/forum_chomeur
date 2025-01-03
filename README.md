@@ -123,6 +123,9 @@ en mode développement sur WSL2
 # lancer le serveur Redis
 redis-server
 
+# lancer le serveur postgres
+sudo service postgresql start
+
 # lancer le serveur Rails
 bin/rails server
 
