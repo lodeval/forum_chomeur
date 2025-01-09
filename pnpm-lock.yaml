@@ -404,20 +404,20 @@ importers:
         specifier: ^4.0.9
         version: 4.0.9
       '@uppy/aws-s3':
-        specifier: ^4.1.3
-        version: 4.1.3(@uppy/core@4.3.1)
+        specifier: ^4.2.1
+        version: 4.2.1(@uppy/core@4.4.1)
       '@uppy/core':
-        specifier: ^4.3.1
-        version: 4.3.1
+        specifier: ^4.4.1
+        version: 4.4.1
       '@uppy/drop-target':
-        specifier: 3.0.2
-        version: 3.0.2(@uppy/core@4.3.1)
+        specifier: 3.1.1
+        version: 3.1.1(@uppy/core@4.4.1)
       '@uppy/utils':
-        specifier: ^6.0.6
-        version: 6.0.6
+        specifier: ^6.1.1
+        version: 6.1.1
       '@uppy/xhr-upload':
-        specifier: ^4.2.3
-        version: 4.2.3(@uppy/core@4.3.1)
+        specifier: ^4.3.2
+        version: 4.3.2(@uppy/core@4.4.1)
       a11y-dialog:
         specifier: 8.1.1
         version: 8.1.1
@@ -2762,34 +2762,34 @@ packages:
   '@types/yauzl@2.10.3':
     resolution: {integrity: sha512-oJoftv0LSuaDZE3Le4DbKX+KS9G36NzOeSap90UIK0yMA/NhKJhqlSGtNDORNRaIbQfzjXDrQa0ytJ6mNRGz/Q==}
 
-  '@uppy/aws-s3@4.1.3':
-    resolution: {integrity: sha512-KKz3NmgvnqMLmplOiQUEwJPQgdP9l7Yu7iPkff1TR4BdvrhAtpSEJcNv1HKEeRXxORKKUz6Dt+Nax7DjPPP+NA==}
+  '@uppy/aws-s3@4.2.1':
+    resolution: {integrity: sha512-wpPO0TXiYFAQMgJJODjvnCc7YkNVwWTUQuXkTELTAI+/N8a1HeRC+Q+v0GRY5CIpODtdJ2sxcwHh+z0UH3obQA==}
     peerDependencies:
-      '@uppy/core': ^4.3.0
+      '@uppy/core': ^4.4.1
 
-  '@uppy/companion-client@4.3.0':
-    resolution: {integrity: sha512-S8Fs7KgLE8CEf225S/j28yZTMqVaqvmesX5mrd/I1H0dHzIoruLYC/3q3QnihGbQRxyobUpnBmo67o24+mAc7g==}
+  '@uppy/companion-client@4.4.1':
+    resolution: {integrity: sha512-ardMacShsfzaIbqHEH48YlpzWZkBj1qhAj0Dvn3r31p9d0HA5xFUvAdLYrZ6ezKvZ0RcDbf0SB5qCrQMkjscXQ==}
     peerDependencies:
-      '@uppy/core': ^4.3.1
+      '@uppy/core': ^4.4.1
 
-  '@uppy/core@4.3.1':
-    resolution: {integrity: sha512-vov6agqmZrbmkG6E5LpSGNOeVXP4u0pe3UXCqVBZvU+WPInA264d4+X7NUnD6cF/BHPfckbfKh+60Tm1A40VEg==}
+  '@uppy/core@4.4.1':
+    resolution: {integrity: sha512-WQnphWj3bk0EYzy4j4rn7nEHKOExqYLm/YOWIpBjXZMY7tJIHbzpv60qHqE6oQsRMwmNcz3mkq8PGR5NubBbvQ==}
 
-  '@uppy/drop-target@3.0.2':
-    resolution: {integrity: sha512-NXUsl7Ohf4iaYwyY5Goic0TPTl1V7qVZ0EQDrbNHRgFR6Lda54Gqh7sFoMeaP9sUutEOwXXvPSLE/VWa2mv1Mg==}
+  '@uppy/drop-target@3.1.1':
+    resolution: {integrity: sha512-/2jnQ3DqfcWGjgoasLBLvwJ3fozavwSXFVULenDmPUI8YPjuxmEtOu61XnZ/OLhRnZo6Qm+kltSd+YUS0P/LNA==}
     peerDependencies:
-      '@uppy/core': ^4.3.0
+      '@uppy/core': ^4.4.1
 
-  '@uppy/store-default@4.1.2':
-    resolution: {integrity: sha512-1Zi4S9rZiiEzDw/7TDNtwCWP8Y/6aBtWzKwP6EWH7NHBKX8yGFlQMRDwAXCKaxDxb46L0RNK8nWjOzHM+0Farg==}
+  '@uppy/store-default@4.2.0':
+    resolution: {integrity: sha512-PieFVa8yTvRHIqsNKfpO/yaJw5Ae/hT7uT58ryw7gvCBY5bHrNWxH5N0XFe8PFHMpLpLn8v3UXGx9ib9QkB6+Q==}
 
-  '@uppy/utils@6.0.6':
-    resolution: {integrity: sha512-7/4jrJTSEth7DKCOZiOEY3JWGTUlwV9Gnrtlp25yJvJ7HbOVQ0ToJUuDz9wCZJ3V2++zfj30JbvBynbOH40WxA==}
+  '@uppy/utils@6.1.1':
+    resolution: {integrity: sha512-60guVvz+TXvN1gEgbTjDAfleo6HeTGE02/9T+tycv7hVqIkzLbYsJBgVFhVY/Y2fBW0fOX/lzKc1kN4YZQtvpA==}
 
-  '@uppy/xhr-upload@4.2.3':
-    resolution: {integrity: sha512-XoqrfNCSADvPXcKHeilyEVNOtoWCI6OFaJA2tRp0EL+L9iF4FRr++SvkgJb7xFv04TCTT1h5CDKxGLmnf0e4yg==}
+  '@uppy/xhr-upload@4.3.2':
+    resolution: {integrity: sha512-dgj7MCZ50fM1mx446PWV/u3X4qgcRw26tIepoHfVI1UNby4p+GS7G7VxcE6IK9zM0epRXmhe609UdMtKWH7NaQ==}
     peerDependencies:
-      '@uppy/core': ^4.3.0
+      '@uppy/core': ^4.4.1
 
   '@webassemblyjs/ast@1.14.1':
     resolution: {integrity: sha512-nuBEDgQfm1ccRp/8bCQrx1frohyufl4JlbMMZ4P1wpeOfDhF6FQkxZJ1b/e+PLwr6X1Nhw6OLme5usuBWYBvuQ==}
@@ -10529,47 +10529,47 @@ snapshots:
       '@types/node': 22.10.5
     optional: true
 
-  '@uppy/aws-s3@4.1.3(@uppy/core@4.3.1)':
+  '@uppy/aws-s3@4.2.1(@uppy/core@4.4.1)':
     dependencies:
-      '@uppy/companion-client': 4.3.0(@uppy/core@4.3.1)
-      '@uppy/core': 4.3.1
-      '@uppy/utils': 6.0.6
+      '@uppy/companion-client': 4.4.1(@uppy/core@4.4.1)
+      '@uppy/core': 4.4.1
+      '@uppy/utils': 6.1.1
 
-  '@uppy/companion-client@4.3.0(@uppy/core@4.3.1)':
+  '@uppy/companion-client@4.4.1(@uppy/core@4.4.1)':
     dependencies:
-      '@uppy/core': 4.3.1
-      '@uppy/utils': 6.0.6
+      '@uppy/core': 4.4.1
+      '@uppy/utils': 6.1.1
       namespace-emitter: 2.0.1
       p-retry: 6.2.1
 
-  '@uppy/core@4.3.1':
+  '@uppy/core@4.4.1':
     dependencies:
       '@transloadit/prettier-bytes': 0.3.5
-      '@uppy/store-default': 4.1.2
-      '@uppy/utils': 6.0.6
+      '@uppy/store-default': 4.2.0
+      '@uppy/utils': 6.1.1
       lodash: 4.17.21
       mime-match: 1.0.2
       namespace-emitter: 2.0.1
       nanoid: 5.0.9
       preact: 10.25.4
 
-  '@uppy/drop-target@3.0.2(@uppy/core@4.3.1)':
+  '@uppy/drop-target@3.1.1(@uppy/core@4.4.1)':
     dependencies:
-      '@uppy/core': 4.3.1
-      '@uppy/utils': 6.0.6
+      '@uppy/core': 4.4.1
+      '@uppy/utils': 6.1.1
 
-  '@uppy/store-default@4.1.2': {}
+  '@uppy/store-default@4.2.0': {}
 
-  '@uppy/utils@6.0.6':
+  '@uppy/utils@6.1.1':
     dependencies:
       lodash: 4.17.21
       preact: 10.25.4
 
-  '@uppy/xhr-upload@4.2.3(@uppy/core@4.3.1)':
+  '@uppy/xhr-upload@4.3.2(@uppy/core@4.4.1)':
     dependencies:
-      '@uppy/companion-client': 4.3.0(@uppy/core@4.3.1)
-      '@uppy/core': 4.3.1
-      '@uppy/utils': 6.0.6
+      '@uppy/companion-client': 4.4.1(@uppy/core@4.4.1)
+      '@uppy/core': 4.4.1
+      '@uppy/utils': 6.1.1
 
   '@webassemblyjs/ast@1.14.1':
     dependencies:
