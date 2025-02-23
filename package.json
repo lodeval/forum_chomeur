@@ -84,6 +84,6 @@
   },
   "dependencies": {
     "@glimmer/component": "1.1.2",
-    "webpack": "^5.0.0"
+    "webpack": "^5.98.0"
   }
 }
