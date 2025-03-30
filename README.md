@@ -129,5 +129,7 @@ sudo service postgresql start
 # lancer le serveur Rails
 bin/rails server
 
-# lancer le serveur Ember
-bin/ember-cli 
+# lancer le serveur Ember en mode développement
+RAILS_ENV=development bin/rails server
+
+
